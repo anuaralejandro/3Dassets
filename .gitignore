@@ -1,0 +1,24 @@
+# Archivos pesados y dependencias
+ComfyUI_windows_portable.7z
+7zr.exe
+
+# ComfyUI
+ComfyUI_windows_portable/python_embeded/
+ComfyUI_windows_portable/ComfyUI/models/
+ComfyUI_windows_portable/ComfyUI/input/
+ComfyUI_windows_portable/ComfyUI/output/
+ComfyUI_windows_portable/update/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# SO
+.DS_Store
+Thumbs.db

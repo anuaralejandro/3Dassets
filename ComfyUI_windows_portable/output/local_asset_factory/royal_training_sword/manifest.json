@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "royal_training_sword",
+  "created_at": "2026-07-20T02:39:05.956507",
+  "status": "failed",
+  "request": {
+    "asset_name": "Royal Training Sword",
+    "asset_type": "weapon",
+    "description_es": "Espada corta ceremonial para una princesa guerrera. Debe tener una hoja ancha y legible, guarda dorada simple, empuñadura azul y una pequeña gema rosa.",
+    "visual_style": "royal_princess_fantasy",
+    "gameplay_role": "hero",
+    "target_platform": "android_mid",
+    "triangle_budget": 2500,
+    "texture_resolution": 512,
+    "seed": 42
+  },
+  "specification": {},
+  "local_backends": {
+    "llm": "ollama",
+    "concept_generator": "comfyui_local",
+    "texture_generator": "comfyui_local",
+    "three_d_generator": "trellis_local",
+    "blender_processing": false
+  },
+  "seeds": {
+    "prompt": 42,
+    "concept_image": 42,
+    "texture": 42,
+    "three_d": 42
+  },
+  "outputs": {
+    "concept_image": "",
+    "texture_files": [],
+    "raw_model": "",
+    "processed_model": "",
+    "preview_renders": []
+  },
+  "technical_target": {
+    "triangle_budget": 2500,
+    "texture_resolution": 512,
+    "maximum_materials": 1
+  },
+  "pipeline_stages": {
+    "brief": "ok",
+    "specification": "missing",
+    "concept_image": "skipped",
+    "textures": "skipped",
+    "trellis_3d": "skipped",
+    "blender": "skipped"
+  },
+  "errors": [
+    "not executed"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "unknown_asset",
+  "created_at": "2026-07-20T04:29:22.831638",
+  "status": "failed",
+  "request": {},
+  "specification": {},
+  "local_backends": {
+    "llm": "ollama",
+    "concept_generator": "comfyui_local",
+    "texture_generator": "comfyui_local",
+    "three_d_generator": "hunyuan3d_local",
+    "blender_processing": false
+  },
+  "seeds": {
+    "prompt": 0,
+    "concept_image": 0,
+    "texture": 0,
+    "three_d": 0
+  },
+  "outputs": {
+    "concept_image": "",
+    "texture_files": [],
+    "raw_model": "",
+    "processed_model": "",
+    "preview_renders": []
+  },
+  "technical_target": {
+    "triangle_budget": 2500,
+    "texture_resolution": 512,
+    "maximum_materials": 1
+  },
+  "pipeline_stages": {
+    "brief": "missing",
+    "specification": "missing",
+    "concept_image": "skipped",
+    "textures": "skipped",
+    "trellis_3d": "skipped",
+    "blender": "skipped"
+  },
+  "errors": [
+    "not executed"
+  ],
+  "warnings": []
+}
